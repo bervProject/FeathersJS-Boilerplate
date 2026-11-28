@@ -13,7 +13,7 @@ services:
       links:
         - db
     db:
-      image: postgres:18-alpine
+      image: postgres:19-alpine
       environment: 
         POSTGRES_PASSWORD: pgsecret123
         POSTGRES_DB: feathersjs_boilerplate
