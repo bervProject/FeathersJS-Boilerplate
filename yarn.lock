@@ -1162,10 +1162,10 @@
     long-timeout "^0.1.1"
     uuid "^11.1.0"
 
-"@feathersjs/commons@^5.0.11", "@feathersjs/commons@^5.0.35", "@feathersjs/commons@^5.0.49", "@feathersjs/commons@^5.0.50":
-  version "5.0.50"
-  resolved "https://registry.yarnpkg.com/@feathersjs/commons/-/commons-5.0.50.tgz#0786fc47d709c50a13b0ffb83fc451afb44b8b5a"
-  integrity sha512-vzdX1G3d2X1WK/cnH3a1PA2ry3z8y8XBvLjl+RHg9wvOAy1g6dOXwD+ULjOK7Z4LrPmbyUG4b4lvsQChdPcbPw==
+"@feathersjs/commons@^5.0.11", "@feathersjs/commons@^5.0.35", "@feathersjs/commons@^5.0.49", "@feathersjs/commons@^5.0.50", "@feathersjs/commons@^5.0.57", "@feathersjs/commons@^5.1.0":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@feathersjs/commons/-/commons-5.1.0.tgz#0f49ada598735135f7b5a0a73d76f27234f537cc"
+  integrity sha512-8mri2rlx+e6i9jsFDLVklWUlxb6U3EWlj2SeQpyB7gt5OPOiesIEhCCp0AmcD3osQRxyPrxEKrVMC7ML3+JRVg==
 
 "@feathersjs/configuration@^5.0.49":
   version "5.0.49"
@@ -1190,6 +1190,11 @@
   resolved "https://registry.yarnpkg.com/@feathersjs/errors/-/errors-5.0.50.tgz#17a5752a78b06170115b56e9edf621c6da781aa8"
   integrity sha512-sMzZbaRfFio3CgbUDmmxjZqlv+6CgrWpR9eS/t1NYUkx2T29qhnMwvIuBefy9Eu4a/B/UrarIAYJaV09GcvDSg==
 
+"@feathersjs/errors@^5.1.0":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@feathersjs/errors/-/errors-5.1.0.tgz#4d3ac66caf7151b6623421ab656e4c600f8dfde8"
+  integrity sha512-xMLPBtmBggLUqcbJMSGA7ziuHBI6Ivms6MpKJAYVNA1+ZP520BKzMzW0LlbBQF/PQpxY3m53y9ZHO2Mfppp9wg==
+
 "@feathersjs/express@^5.0.50":
   version "5.0.50"
   resolved "https://registry.yarnpkg.com/@feathersjs/express/-/express-5.0.50.tgz#25ebfc036ef3da31d291a8de36f08f67373f8ab0"
@@ -1208,12 +1213,12 @@
     cors "^2.8.6"
     express "^4.21.2"
 
-"@feathersjs/feathers@^5.0.35", "@feathersjs/feathers@^5.0.44", "@feathersjs/feathers@^5.0.49", "@feathersjs/feathers@^5.0.50":
-  version "5.0.50"
-  resolved "https://registry.yarnpkg.com/@feathersjs/feathers/-/feathers-5.0.50.tgz#4faf14877712dd259cf245d492cf758575cf43a5"
-  integrity sha512-rd3swoLKXZ70bcRQovmu1CdIe6NRLnvYmokM/nIyWUo0pHs5sJKZX/slhcNg/Mopcna1tRNZ8+1zzQ7bSKbs3Q==
+"@feathersjs/feathers@^5.0.35", "@feathersjs/feathers@^5.0.44", "@feathersjs/feathers@^5.0.49", "@feathersjs/feathers@^5.0.50", "@feathersjs/feathers@^5.0.57", "@feathersjs/feathers@^5.1.0":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@feathersjs/feathers/-/feathers-5.1.0.tgz#6151902db5ad04f0ff2dd8a0673f07aeb091161f"
+  integrity sha512-OrLtdozuGCzATsl4R4yHjTOHZxLikiY4vh6J96WkyFsiU5fsGijP391tk+N014758UoPosGGMjtQyNbQGP64Xw==
   dependencies:
-    "@feathersjs/commons" "^5.0.50"
+    "@feathersjs/commons" "^5.1.0"
     "@feathersjs/hooks" "^0.9.0"
     events "^3.3.0"
 
@@ -1258,24 +1263,24 @@
     ajv-formats "^3.0.1"
     json-schema-to-ts "^3.1.1"
 
-"@feathersjs/socketio@^5.0.50":
-  version "5.0.50"
-  resolved "https://registry.yarnpkg.com/@feathersjs/socketio/-/socketio-5.0.50.tgz#ded0129b507e17e174ce57d0d8742f507820100f"
-  integrity sha512-+IHpmrGj/ClG3DY59Le/xl5ETQY8rNRNBgsaCJc8rMRruPZQ8LVSpL03Df4KbvzF96PuCfx9Y6JfuURN36EKHw==
+"@feathersjs/socketio@^5.0.57":
+  version "5.0.57"
+  resolved "https://registry.yarnpkg.com/@feathersjs/socketio/-/socketio-5.0.57.tgz#13bda5add578f34a326d9497deb3a4a7047bbcf9"
+  integrity sha512-DpHbVW4LSuTHMc9XPXRMkMBhzTc3/Wn3sdIfX2uX8WQ7u/lmCRxJk0tTttzE0C8HpMkVo+aGpFpQ+6Tr8w2nXw==
   dependencies:
-    "@feathersjs/commons" "^5.0.50"
-    "@feathersjs/feathers" "^5.0.50"
-    "@feathersjs/transport-commons" "^5.0.50"
-    socket.io "^4.8.3"
+    "@feathersjs/commons" "^5.0.57"
+    "@feathersjs/feathers" "^5.0.57"
+    "@feathersjs/transport-commons" "^5.0.57"
+    socket.io "^4.8.4"
 
-"@feathersjs/transport-commons@^5.0.50":
-  version "5.0.50"
-  resolved "https://registry.yarnpkg.com/@feathersjs/transport-commons/-/transport-commons-5.0.50.tgz#4a64ea62bf49ab5603b1e05cb6840180d8d0bad9"
-  integrity sha512-GCQneevIzzk6u3EDSfk4VXSm2/kNBQv9MU2aqmsNDeOV1VsPxn9/Qd4myHLQiXafHM8ZkASNNC19fM6d7tyiVQ==
+"@feathersjs/transport-commons@^5.0.50", "@feathersjs/transport-commons@^5.0.57":
+  version "5.1.0"
+  resolved "https://registry.yarnpkg.com/@feathersjs/transport-commons/-/transport-commons-5.1.0.tgz#21a1ee0b5e2583a3f0f10fa2061255beb0d77d87"
+  integrity sha512-XWq1eFGom3eyyqat15t4f2ZrEYJC4LzJVE656y610RAQzE2n0olvVz0txlifbhXPrQD81rjau83TSYBqiLACQA==
   dependencies:
-    "@feathersjs/commons" "^5.0.50"
-    "@feathersjs/errors" "^5.0.50"
-    "@feathersjs/feathers" "^5.0.50"
+    "@feathersjs/commons" "^5.1.0"
+    "@feathersjs/errors" "^5.1.0"
+    "@feathersjs/feathers" "^5.1.0"
     encodeurl "^2.0.0"
     lodash "^4.18.1"
 
@@ -2908,11 +2913,6 @@ base64-js@^1.3.0, base64-js@^1.3.1:
   version "1.5.1"
   resolved "https://registry.yarnpkg.com/base64-js/-/base64-js-1.5.1.tgz#1b1b440160a5bf7ad40b650f095963481903930a"
   integrity sha512-AKpaYlHn8t4SVbOHCy+b5+KKgvR4vrsD8vbvrbiQJps7fKDTkjkDry6ji0rUJjC0kzbNePLwzxq8iypo41qeWA==
-
-base64id@~2.0.0:
-  version "2.0.0"
-  resolved "https://registry.yarnpkg.com/base64id/-/base64id-2.0.0.tgz#2770ac6bc47d312af97a8bf9a634342e0cd25cb6"
-  integrity sha512-lGe34o6EHj9y3Kts9R4ZYs/Gr+6N7MCaMlIFA3F1R2O5/m7K06AxfSeO5530PEERE6/WyEg3lsuyw4GHlPZHog==
 
 baseline-browser-mapping@^2.11.12:
   version "2.11.20"
@@ -6517,13 +6517,12 @@ socket.io-parser@~4.2.4:
     "@socket.io/component-emitter" "~3.1.0"
     debug "~4.4.1"
 
-socket.io@^4.8.3:
-  version "4.8.3"
-  resolved "https://registry.yarnpkg.com/socket.io/-/socket.io-4.8.3.tgz#ca6ba1431c69532e1e0a6f496deebeb601dbc4df"
-  integrity sha512-2Dd78bqzzjE6KPkD5fHZmDAKRNe3J15q+YHDrIsy9WEkqttc7GY+kT9OBLSMaPbQaEd0x1BjcmtMtXkfpc+T5A==
+socket.io@^4.8.4:
+  version "4.8.4"
+  resolved "https://registry.yarnpkg.com/socket.io/-/socket.io-4.8.4.tgz#24bbb030792ce328ec3b73578b0dd8e63db7bbb7"
+  integrity sha512-9ZV9zg8vN8hO3Y25DhR7nUkJ1VDnBhq5O/JrXhFT9s6+F0gqytSASTHVfCFc2mJXaTfARroErplXlzFWwETZqQ==
   dependencies:
     accepts "~1.3.4"
-    base64id "~2.0.0"
     cors "~2.8.5"
     debug "~4.4.1"
     engine.io "~6.6.0"
